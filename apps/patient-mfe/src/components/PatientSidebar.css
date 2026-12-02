@@ -1,0 +1,69 @@
+.patient-sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  padding: 20px 12px;
+  background: #fff;
+  border-right: 1px solid #e5e7eb;
+  min-height: calc(100vh - 60px);
+}
+
+.patient-sidebar__section-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #9ca3af;
+  padding: 0 10px;
+  margin-bottom: 8px;
+}
+
+.patient-sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.patient-sidebar__link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  transition: background 0.15s, color 0.15s;
+}
+
+.patient-sidebar__link:hover {
+  background: #f0f9ff;
+  color: #0369a1;
+}
+
+.patient-sidebar__link--active {
+  background: #e0f2fe;
+  color: #0369a1;
+  font-weight: 600;
+}
+
+.patient-sidebar__icon { font-size: 16px; }
+.patient-sidebar__label { flex: 1; }
+
+.patient-sidebar__badge {
+  background: #ef4444;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+}
+
+.patient-sidebar__badge--yellow {
+  background: #f59e0b;
+}

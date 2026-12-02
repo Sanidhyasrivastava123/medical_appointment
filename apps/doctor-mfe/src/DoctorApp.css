@@ -1,0 +1,11 @@
+.doctor-app {
+  display: flex;
+  min-height: calc(100vh - 60px);
+}
+
+.doctor-app__content {
+  flex: 1;
+  padding: 28px 32px;
+  background: #f0fdf4;
+  overflow-y: auto;
+}

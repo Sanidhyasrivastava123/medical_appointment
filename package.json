@@ -1,0 +1,17 @@
+{
+  "name": "mediconnect",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:shell": "npm run dev --workspace=apps/shell-app",
+    "dev:patient": "npm run dev --workspace=apps/patient-mfe",
+    "dev:doctor": "npm run dev --workspace=apps/doctor-mfe",
+    "build:shared-store": "npm run build --workspace=packages/shared-store",
+    "build:shared-ui": "npm run build --workspace=packages/shared-ui",
+    "install:all": "npm install"
+  }
+}

@@ -1,0 +1,222 @@
+.book-appointment {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.book-appointment__header h1 {
+  margin: 0 0 4px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.book-appointment__header p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Doctor grid */
+.doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.doctor-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 2px solid #e5e7eb;
+  background: #fff;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.15s, background 0.15s;
+  position: relative;
+}
+
+.doctor-card:hover { border-color: #0ea5e9; background: #f0f9ff; }
+.doctor-card--selected { border-color: #0ea5e9; background: #e0f2fe; }
+
+.doctor-card__avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #0ea5e9;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.doctor-card__name {
+  margin: 0 0 2px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.doctor-card__specialty {
+  margin: 0;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.doctor-card__check {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  color: #0ea5e9;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* Date & time */
+.datetime-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-input {
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #d1d5db;
+  font-size: 14px;
+  color: #111827;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.form-input:focus { border-color: #0ea5e9; }
+
+/* Time slots */
+.time-slots { margin-top: 16px; }
+
+.time-slots__label {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.time-slots__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.time-slot {
+  padding: 7px 14px;
+  border-radius: 6px;
+  border: 1.5px solid #d1d5db;
+  background: #fff;
+  font-size: 13px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+.time-slot:hover { border-color: #0ea5e9; background: #f0f9ff; color: #0369a1; }
+.time-slot--selected { border-color: #0ea5e9; background: #0ea5e9; color: #fff; }
+
+/* Reason textarea */
+.form-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1.5px solid #d1d5db;
+  font-size: 14px;
+  font-family: inherit;
+  color: #111827;
+  resize: vertical;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.15s;
+}
+.form-textarea:focus { border-color: #0ea5e9; }
+
+/* Summary */
+.summary { display: flex; flex-direction: column; gap: 12px; }
+
+.summary__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 14px;
+}
+.summary__row:last-child { border-bottom: none; padding-bottom: 0; }
+
+.summary__label { color: #6b7280; font-weight: 500; }
+.summary__value { color: #111827; font-weight: 600; }
+
+/* Actions */
+.book-appointment__actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+/* Error */
+.form-error {
+  color: #ef4444;
+  font-size: 13px;
+  margin: 0;
+  padding: 10px 14px;
+  background: #fee2e2;
+  border-radius: 6px;
+}
+
+/* Success */
+.book-success {
+  max-width: 480px;
+  margin: 40px auto;
+}
+
+.book-success__inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.book-success__icon { font-size: 48px; }
+
+.book-success__inner h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #111827;
+}
+
+.book-success__inner p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.book-success__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 8px;
+}

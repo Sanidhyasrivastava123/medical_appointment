@@ -1,0 +1,11 @@
+.patient-app {
+  display: flex;
+  min-height: calc(100vh - 60px);
+}
+
+.patient-app__content {
+  flex: 1;
+  padding: 28px 32px;
+  background: #f0f9ff;
+  overflow-y: auto;
+}
