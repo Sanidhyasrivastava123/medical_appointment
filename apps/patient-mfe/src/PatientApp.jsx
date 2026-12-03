@@ -4,6 +4,7 @@ import PatientDashboard from './pages/PatientDashboard.jsx'
 import BookAppointment from './pages/BookAppointment.jsx'
 import AppointmentList from './pages/AppointmentList.jsx'
 import PatientNotifications from './pages/PatientNotifications.jsx'
+import HealthTipsPage from './pages/HealthTipsPage.jsx'
 import './PatientApp.css'
 
 /**
@@ -23,6 +24,7 @@ export default function PatientApp() {
           <Route index element={<PatientDashboard />} />
           <Route path="book" element={<BookAppointment />} />
           <Route path="appointments" element={<AppointmentList />} />
+          <Route path="health-tips" element={<HealthTipsPage />} />
           <Route path="notifications" element={<PatientNotifications />} />
           {/* Catch-all: redirect unknown patient paths to dashboard */}
           <Route path="*" element={<Navigate to="/patient" replace />} />

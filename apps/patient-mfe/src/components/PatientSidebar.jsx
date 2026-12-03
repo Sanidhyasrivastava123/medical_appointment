@@ -8,9 +8,10 @@ import {
 import './PatientSidebar.css'
 
 const NAV_ITEMS = [
-  { to: '/patient',               label: 'Dashboard', icon: '🏠', exact: true },
+  { to: '/patient',               label: 'Dashboard',       icon: '🏠', exact: true },
   { to: '/patient/book',          label: 'Book Appointment', icon: '📅' },
   { to: '/patient/appointments',  label: 'My Appointments',  icon: '📋' },
+  { to: '/patient/health-tips',   label: 'Health Tips',      icon: '💡' },
   { to: '/patient/notifications', label: 'Notifications',    icon: '🔔' },
 ]
 

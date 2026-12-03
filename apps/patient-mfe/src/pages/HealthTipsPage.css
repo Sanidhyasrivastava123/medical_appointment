@@ -1,0 +1,233 @@
+/* ─── Layout ──────────────────────────────────────────────────────────────── */
+.health-tips {
+  padding: 2rem;
+  max-width: 1100px;
+}
+
+/* ─── Header ──────────────────────────────────────────────────────────────── */
+.health-tips__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.health-tips__title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 0.25rem;
+}
+
+.health-tips__subtitle {
+  font-size: 0.9rem;
+  color: #64748b;
+  margin: 0;
+}
+
+.health-tips__api-badge {
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  align-self: center;
+}
+
+/* ─── Info Banner ─────────────────────────────────────────────────────────── */
+.health-tips__info-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  color: #0369a1;
+  margin-bottom: 1.75rem;
+}
+
+.health-tips__info-icon {
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.health-tips__code {
+  background: #e0f2fe;
+  border-radius: 4px;
+  padding: 0.1rem 0.4rem;
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+}
+
+/* ─── Grid ────────────────────────────────────────────────────────────────── */
+.health-tips__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+/* ─── Card ────────────────────────────────────────────────────────────────── */
+.health-tips__card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.health-tips__card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.health-tips__card-id {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #94a3b8;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.health-tips__card-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+  line-height: 1.4;
+  /* Capitalize first letter; JSONPlaceholder titles are lowercase */
+  text-transform: capitalize;
+}
+
+.health-tips__card-body {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.6;
+  flex: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.health-tips__card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.health-tips__card-tag {
+  background: #dcfce7;
+  color: #15803d;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.health-tips__card-author {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+/* ─── Pagination ──────────────────────────────────────────────────────────── */
+.health-tips__pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.health-tips__page-btn {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s;
+}
+
+.health-tips__page-btn:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.health-tips__page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.health-tips__page-info {
+  font-size: 0.875rem;
+  color: #475569;
+  font-weight: 500;
+  min-width: 100px;
+  text-align: center;
+}
+
+/* ─── Loading / Error states ──────────────────────────────────────────────── */
+.health-tips__state-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  min-height: 60vh;
+  color: #475569;
+}
+
+.health-tips__state-wrapper--error {
+  color: #dc2626;
+}
+
+.health-tips__spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid #e2e8f0;
+  border-top-color: #3b82f6;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.health-tips__state-icon {
+  font-size: 2.5rem;
+}
+
+.health-tips__state-text {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.health-tips__retry-btn {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.health-tips__retry-btn:hover {
+  background: #dc2626;
+}
